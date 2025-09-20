@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: theme('colors.border');
+  }
+  
+  html {
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+  
+  body {
+    color: theme('colors.text-primary');
+    background-color: theme('colors.bg');
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-primary/90 transition-colors duration-150;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary text-white px-6 py-3 rounded-md font-medium hover:bg-secondary/90 transition-colors duration-150;
+  }
+  
+  .btn-outline {
+    @apply border border-border text-text-primary px-6 py-3 rounded-md font-medium hover:bg-surface transition-colors duration-150;
+  }
+  
+  .card {
+    @apply bg-surface border border-border rounded-lg shadow-sm;
+  }
+  
+  .gradient-bg {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+  
+  .gradient-accent {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  }
+}
